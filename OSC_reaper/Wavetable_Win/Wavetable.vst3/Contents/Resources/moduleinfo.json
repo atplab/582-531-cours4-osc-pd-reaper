@@ -1,0 +1,58 @@
+{
+  "Name": "Wavetable",
+  "Version": "1.0.22",
+  "Factory Info": {
+    "Vendor": "SocaLabs",
+    "URL": "https://socalabs.com/",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "56535457617665776176657461626C65",
+      "Category": "Audio Module Class",
+      "Name": "Wavetable",
+      "Vendor": "SocaLabs",
+      "Version": "1.0.22",
+      "SDKVersion": "VST 3.7.12",
+      "Sub Categories": [
+        "Instrument",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "56534557617665776176657461626C65",
+      "Category": "Component Controller Class",
+      "Name": "Wavetable",
+      "Vendor": "SocaLabs",
+      "Version": "1.0.22",
+      "SDKVersion": "VST 3.7.12",
+      "Sub Categories": [
+        "Instrument",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF01C0DEF00D536F636157617665",
+      "Category": "Plugin Compatibility Class",
+      "Name": "Wavetable",
+      "Vendor": "SocaLabs",
+      "Version": "1.0.22",
+      "SDKVersion": "VST 3.7.12",
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
